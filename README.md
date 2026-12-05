@@ -34,7 +34,6 @@
 ## 🚀 Highlight Projects
 
 * **WasteRoute-Env**: Built a graph-based reinforcement learning city simulation for urban waste collection routing using OpenEnv, integrating Qwen2.5-72B as a baseline evaluation agent and deploying it live via Docker on Hugging Face Spaces.
-* **Empirical Algorithmic Complexity Profiler**: Engineered an ML-driven runtime profiling sandbox using log-log OLS regression to forecast Big-O algorithmic complexities with $R^2 > 0.99$ while dynamically resolving microsecond hardware noise floors.
 
 ---
 
